@@ -1,0 +1,15 @@
+/home/erik/metodologias-de-programacion/Practica6/Practica6/bin/Debug/net10.0/Practica6
+/home/erik/metodologias-de-programacion/Practica6/Practica6/bin/Debug/net10.0/Practica6.deps.json
+/home/erik/metodologias-de-programacion/Practica6/Practica6/bin/Debug/net10.0/Practica6.runtimeconfig.json
+/home/erik/metodologias-de-programacion/Practica6/Practica6/bin/Debug/net10.0/Practica6.dll
+/home/erik/metodologias-de-programacion/Practica6/Practica6/bin/Debug/net10.0/Practica6.pdb
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/Practica6.GeneratedMSBuildEditorConfig.editorconfig
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/Practica6.AssemblyInfoInputs.cache
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/Practica6.AssemblyInfo.cs
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/Practica6.csproj.CoreCompileInputs.cache
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/Practica6.sourcelink.json
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/Practica6.dll
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/refint/Practica6.dll
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/Practica6.pdb
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/Practica6.genruntimeconfig.cache
+/home/erik/metodologias-de-programacion/Practica6/Practica6/obj/Debug/net10.0/ref/Practica6.dll

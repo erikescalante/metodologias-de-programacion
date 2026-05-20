@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Practica6", "Practica6\Practica6.csproj", "{26204FCC-7F41-4088-B74D-ED66FF9E696B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{26204FCC-7F41-4088-B74D-ED66FF9E696B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26204FCC-7F41-4088-B74D-ED66FF9E696B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26204FCC-7F41-4088-B74D-ED66FF9E696B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26204FCC-7F41-4088-B74D-ED66FF9E696B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
