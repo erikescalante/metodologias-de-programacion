@@ -1,0 +1,10 @@
+namespace Practica7.Command;
+
+public class OrdenInicio(Aula aula) : IOrdenEnAula1
+{
+    //variables 
+    private readonly Aula _aula = aula;
+    
+    //method
+    public void Ejecutar() => _aula.Comenzar();
+}

@@ -1,0 +1,15 @@
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/Practica7.GeneratedMSBuildEditorConfig.editorconfig
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/Practica7.AssemblyInfoInputs.cache
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/Practica7.AssemblyInfo.cs
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/Practica7.csproj.CoreCompileInputs.cache
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/Practica7.sourcelink.json
+/home/erik/metodologias-de-programacion/Practica7/Practica7/bin/Debug/net10.0/Practica7
+/home/erik/metodologias-de-programacion/Practica7/Practica7/bin/Debug/net10.0/Practica7.deps.json
+/home/erik/metodologias-de-programacion/Practica7/Practica7/bin/Debug/net10.0/Practica7.runtimeconfig.json
+/home/erik/metodologias-de-programacion/Practica7/Practica7/bin/Debug/net10.0/Practica7.dll
+/home/erik/metodologias-de-programacion/Practica7/Practica7/bin/Debug/net10.0/Practica7.pdb
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/Practica7.dll
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/refint/Practica7.dll
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/Practica7.pdb
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/Practica7.genruntimeconfig.cache
+/home/erik/metodologias-de-programacion/Practica7/Practica7/obj/Debug/net10.0/ref/Practica7.dll
